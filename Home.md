@@ -1,5 +1,6 @@
-### 
-Access Website at teamstudy.ca
+###TeamStudy
+
+Website Url: http://teamstudy.ca/
 
 ##Internal Meetings
 
