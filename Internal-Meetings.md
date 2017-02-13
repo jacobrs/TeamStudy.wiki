@@ -1,11 +1,12 @@
-# Meeting #1  
+# Sprint #1  
+## Meeting 1
 Wednesday January 25th 2017  
 Time 12:00 PM to 13:00 PM (60 mins)  
 Absent: Jacob, Olivier, Pablo 
 
-## Group Brainstorming:
+### Group Brainstorming:
 
-###  Possible Features: 
+**Possible Features:** 
 - Study group search
 - Document distribution
 - Attendance taking
@@ -16,7 +17,7 @@ Absent: Jacob, Olivier, Pablo
 - Integrate with Facebook
 - Difference from Moodle: focused more on student-student and student-TA interaction
 
-### Role split
+**Role split** 
 - Front end: Simon, Olivier
 - Back end: Dylan, Phil, Pablo
 - Team lead: Martin
@@ -26,14 +27,14 @@ Absent: Jacob, Olivier, Pablo
 
 
 
-# Meeting #2 
+## Meeting #2 
 Wednesday February 1st 2017   
 Time 12:00 PM to 14:00 PM (120 mins)  
 Absent: No one  
 
-## Planning Sprint 2:
+### Planning Sprint 2:
 
-### Assignment of Issues
+**Assignment of Issues**
 
 * AT:Registration > 0sp Dylan, Pablo (dev story)
 * ATs for Login > 0sp Dylan (dev story)
@@ -61,30 +62,31 @@ Absent: No one
 * Users do not get redirected to the profile page on successful log in > 0sp Jacob, Simon (dev story)
 * Persistent Cookies > 0sp Jacob (dev story)    
 
-### Notes  
+**Notes**  
 * Study groups can be displayed on a sidebar as channels (like Slack)
 * When you join a group you should have the option to join as TA  
 * Implement a settings page  
 
 
+# Sprint #2  
+## Meeting #3  
+Wednesday February 8th 2017  
+Time 10:00 AM to 10:15 AM (15 mins)  
+Absent: No one  
 
-# Meeting #3  
-Wednesday February 8th 2017
-Time 10:00 AM to 10:15 AM (15 mins)
-Absent: No one
+### Working on the tasks for Sprint 2
+Since there was no sprint planning and everyone was busy working on their tasks assigned for the Sprint 2, the team agreed on pushing the meeting to Friday February 10th.   
 
-## Working on the tasks for Sprint 2
-Since there was no sprint planning and everyone was busy working on their tasks assigned for the Sprint 2, the team agreed on  pushing the meeting to Friday February 10th.
+This way we can have more time to complete the tasks and have a more productive meeting on Friday.  
 
 
-
-# Meeting #4 
-Friday February 10th 2017
+## Meeting #4 
+Friday February 10th 2017  
 Time 13:15 PM to 14:00 PM (45 mins)  
-Absent: Philippe 
+Absent: Philippe   
 
-## Minutes
-Small meeting during the tutorial while waiting for our meeting with the customer. The highlights of the meeting are as follows:
+### Tracking Progress
+Meeting during the tutorial while waiting for our meeting with the customer. The highlights of the meeting are as follows:
 - Team gave their status of their task progress for sprint 2. 
 - Team agreed on not creating issues without mentioning Martin. 
 - Team discussed about focusing more on the documentation.
