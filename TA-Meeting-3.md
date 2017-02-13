@@ -3,17 +3,16 @@
 
 **TA**:Checked:
 
-Github needs to be more organized and follow conventions
+Ta Mentioned that the GitHub needs to be more organized and follow conventions mentioned in class
+- Issues should access Risk associated with them.
+- Tasks should include a breakdown
+- Breakdown items must use action verbs
+- User stories must be in the form "As a user I want to"
+- Must have burndown chart ad the end of the sprint
+- Must calculate velocity at the end of the sprint
 
-Team asks TA how to properly assess the risk of a task/story 
+Team asks how to properly assess the risk of a task/story 
+TA explains that it should be an estimation of how a task might affect others or the possibility of complications.
+It should be evaluated using: none, low, medium or high risk 
 
-TA explains how to assess the risk of a story 
--Use: none, low, medium or high risk 
 
-TA checks team's breakdown of tasks and stories 
-
-Must add verb to our task 
-Description starts with ' As a user....' 
-Must follow task breakdown convention for stories 
-Add burndown chart 
-Add velocity 
