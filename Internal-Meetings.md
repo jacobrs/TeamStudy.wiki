@@ -17,7 +17,7 @@ Absent: Jacob, Olivier, Pablo
 - Difference from Moodle: focused more on student-student and student-TA interaction
 
 ### Role split
-- Front end: Simon, Oli	
+- Front end: Simon, Olivier
 - Back end: Dylan, Phil, Pablo
 - Team lead: Martin
 - Technical lead: Jacob
@@ -31,34 +31,35 @@ Absent: No one
 
 ## Planning Sprint 2:
 
-Sam is going to design the dashboard/profile page   
-Study groups can be on the side as channels on slack  
-Main Components   
-*          Design Pages > 3sp Sam
-*          Nav -- gloabl > 5sp Simon
-*          Profile page > 3sp Martin
-*          Update info > 2sp Martin
-*          Implement backend API for profile page > Phil 3sp
+### Assignment of Issues
 
-Form Validation for registration and login validation on client side > oli  
-* Profile edit form validation 3sp
-* Login validation 2sp
-* Registration validation 3sp   
- 
-Implement ATs and UTs > Dylan Pablo  
-* Registration 5sp  
-* Login 2sp  
+* AT:Registration > 0sp Dylan, Pablo (dev story)
+* ATs for Login > 0sp Dylan (dev story)
 
-Set up the server with Contious Integration and Persistant cookies > Jacob  
-* Server 2sp  
-* CI 5sp  
-* Cookies 3sp  
+* Design: Profile page and Dashboard > 3sp Sam
 
-Dummy pages: 
-* Make dummy page for study groups > 3sp pablo  
-* Remove Profile page dummt > 1sp Simon  
+* Navigation Bar > 5sp Simon
 
-Notes:  
-Extra features  
-When you join a group you should have the option to join as TA  
-Implement Setting page  
+* Component: Profile Page > 3sp Martin
+* Update information in profile page > 2sp Martin
+* Generate Burndown for sprint 2 > 0sp Martin (dev story)
+
+* Implement Backend API for profile page > 0sp Phil (dev story) 
+* BACK END: Registration form validation > 0sp Phil (dev story)
+
+* Login Validation > 2sp Olivier
+* Registration Validation > 3sp Olivier
+* Form Validation for Profile edit > 3sp Olivier
+
+* Create UPDATE API User endpoint > 0sp Pablo (dev story)
+* Testing: Test User API endpoints > 0sp Pablo, Phil (dev story)
+
+* Set up Continuous Deployment > 0sp Jacob (dev story)
+* Set up Server > 0sp Jacob (dev story)
+* Users do not get redirected to the profile page on successful log in > 0sp Jacob, Simon (dev story)
+* Persistent Cookies > 0sp Jacob (dev story)    
+
+### Notes  
+* Study groups can be displayed on a sidebar as channels (like Slack)
+* When you join a group you should have the option to join as TA  
+* Implement a settings page  
