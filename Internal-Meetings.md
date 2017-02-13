@@ -1,9 +1,9 @@
+# Meeting #1  
 Wednesday January 25th 2017  
 Time 12:00 PM to 13:00 PM (60 mins)  
-Meeting #1  
 Absent: Jacob, Olivier, Pablo 
 
-# Group Brainstorming:
+## Group Brainstorming:
 
 ###  Possible feature Features: 
 - Study group finding
@@ -25,12 +25,13 @@ Absent: Jacob, Olivier, Pablo
 - Designer: Samantha
 - Tester: Everyone 
 
- Wednesday February 1 2017   
+# Meeting #2 
+Wednesday February 1 2017   
 Time 12:00 PM to 14:00 PM (120 mins)  
-Meeting #2  
+ 
 Absent: No one  
 
-# Planning Sprint 2:
+## Planning Sprint 2:
 
 Sam is going to design the dashboard/profile page   
     Study groups can be on the side as channels on slack  
