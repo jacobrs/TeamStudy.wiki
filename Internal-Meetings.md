@@ -5,37 +5,35 @@ Absent: Jacob, Olivier, Pablo
 
 ## Group Brainstorming:
 
-###  Possible feature Features: 
-- Study group finding
+###  Possible Features: 
+- Study group search
 - Document distribution
 - Attendance taking
-- Scratch Pad
+- Scratch pad
 - Book meetings with TA
-- Study Lead
+- Appoint study lead
 - Chat/Forums
-- Integrate with facebook
-- Difference from moodle is focused more on student interaction
+- Integrate with Facebook
+- Difference from Moodle: focused more on student-student and student-TA interaction
 
 ### Role split
-- Front end: Simon 
-- Back end: Dylan, Phil
-- Generalist: Pablo,Oli	
+- Front end: Simon, Oli	
+- Back end: Dylan, Phil, Pablo
 - Team lead: Martin
 - Technical lead: Jacob
 - Designer: Samantha
 - Tester: Everyone 
 
 # Meeting #2 
-Wednesday February 1 2017   
+Wednesday February 1st 2017   
 Time 12:00 PM to 14:00 PM (120 mins)  
- 
 Absent: No one  
 
 ## Planning Sprint 2:
 
 Sam is going to design the dashboard/profile page   
-    Study groups can be on the side as channels on slack  
-    Main Components   
+Study groups can be on the side as channels on slack  
+Main Components   
 *          Design Pages > 3sp Sam
 *          Nav -- gloabl > 5sp Simon
 *          Profile page > 3sp Martin
