@@ -10,7 +10,7 @@ Website Url: http://teamstudy.ca/
 
 [Meeting 3](https://github.com/jacobrs/SOEN341/wiki/Meeting-3-(February-8th-2017)) (February 8th 2017)
 
-[Meeting 4](https://github.com/jacobrs/SOEN341/wiki/Meeting-4-(February-10th-2017)) (February 10th 2017)
+[Meeting 4](https://github.com/jacobrs/SOEN341/wiki/Meeting-4-(-February-10th-2017)) (February 10th 2017)
 
 ##Customer Meetings
 
