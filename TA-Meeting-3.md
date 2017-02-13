@@ -1,8 +1,6 @@
 ###TA Meeting 3
 > **Date**: February 10th 2017
 
-**TA**:Checked:
-
 Ta Mentioned that the GitHub needs to be more organized and follow conventions mentioned in class
 - Issues should access Risk associated with them.
 - Tasks should include a breakdown
