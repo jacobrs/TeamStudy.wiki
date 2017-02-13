@@ -26,3 +26,36 @@
 **Customer**: Good connection between students and TAs. Coursera groups could compare to the study groups. Create the backlog with the features, break them down when you start tackling them.<br>
 **Martin**: Team formation, how will the roles be assigned.<br>
 **Customer**: Discussion of technology. Mongodb price discussion (It's free) Everything looks good and on track.<br>
+
+
+
+###TA Meeting 2
+> **Date**: February 3rd 2017
+
+**TA**:Checked:
+* Login and Registration
+* Commits onto master
+* Travis CI
+* Issues linked to commits
+* Sprint 1 and Sprint 2
+* Checked the pull request with comments
+* Talked about user stories and epics
+* Maybe we need to change some user stories to dev stories
+* Make a new milestone called backlog
+
+
+
+###TA Meeting 3
+> **Date**: February 10th 2017
+
+Ta Mentioned that the GitHub needs to be more organized and follow conventions mentioned in class
+- Issues should access Risk associated with them.
+- Tasks should include a breakdown
+- Breakdown items must use action verbs
+- User stories must be in the form "As a user I want to"
+- Must have burndown chart ad the end of the sprint
+- Must calculate velocity at the end of the sprint
+
+Team asks how to properly assess the risk of a task/story 
+TA explains that it should be an estimation of how a task might affect others or the possibility of complications.
+It should be evaluated using: none, low, medium or high risk 
