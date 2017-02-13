@@ -1,3 +1,6 @@
+### 
+Access Website at teamstudy.ca
+
 ##Internal Meetings
 
 [Meeting 1](https://github.com/jacobrs/SOEN341/wiki/Meeting-1-(January-25th-2017)) (January 25th 2017)
