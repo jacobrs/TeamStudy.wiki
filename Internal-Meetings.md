@@ -24,6 +24,8 @@ Absent: Jacob, Olivier, Pablo
 - Designer: Samantha
 - Tester: Everyone 
 
+
+
 # Meeting #2 
 Wednesday February 1st 2017   
 Time 12:00 PM to 14:00 PM (120 mins)  
@@ -63,3 +65,27 @@ Absent: No one
 * Study groups can be displayed on a sidebar as channels (like Slack)
 * When you join a group you should have the option to join as TA  
 * Implement a settings page  
+
+
+
+# Meeting #3  
+Wednesday February 8th 2017
+Time 10:00 AM to 10:15 AM (15 mins)
+Absent: No one
+
+## Working on the tasks for Sprint 2
+Since there was no sprint planning and everyone was busy working on their tasks assigned for the Sprint 2, the team agreed on  pushing the meeting to Friday February 10th.
+
+
+
+# Meeting #4 
+Friday February 10th 2017
+Time 13:15 PM to 14:00 PM (45 mins)  
+Absent: Philippe 
+
+## Minutes
+Small meeting during the tutorial while waiting for our meeting with the customer. The highlights of the meeting are as follows:
+- Team gave their status of their task progress for sprint 2. 
+- Team agreed on not creating issues without mentioning Martin. 
+- Team discussed about focusing more on the documentation.
+- Team agreed on being less perfectionist about the quality of the code. 
