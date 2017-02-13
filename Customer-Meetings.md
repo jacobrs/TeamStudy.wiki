@@ -1,4 +1,4 @@
-###TA Meeting 1
+# TA Meeting #1
 > **Date**: January 27th 2017
 
 **Martin**: Explanation of the web application, comparison to Moodle with a focus of study groups with student and TA involvement. Feature list:
@@ -29,7 +29,7 @@
 
 
 
-###TA Meeting 2
+# TA Meeting #2
 > **Date**: February 3rd 2017
 
 **TA**:Checked:
@@ -45,7 +45,7 @@
 
 
 
-###TA Meeting 3
+# TA Meeting #3
 > **Date**: February 10th 2017
 
 Ta Mentioned that the GitHub needs to be more organized and follow conventions mentioned in class
