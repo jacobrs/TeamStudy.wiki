@@ -1,4 +1,5 @@
 Wednesday January 25th  
+Time 12:00 PM to 13:00 PM (60 mins)  
 Meeting #1  
 Absent: Jacob, Olivier, Pablo 
 
