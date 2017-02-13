@@ -1,4 +1,5 @@
-Wednesday February 1  
+Wednesday February 1   
+Time 12:00 PM to 14:00 PM (120 mins)  
 Meeting #2  
 Absent: No one  
 
