@@ -91,3 +91,15 @@ Meeting during the tutorial while waiting for our meeting with the customer. The
 - Team agreed on not creating issues without mentioning Martin. 
 - Team discussed about focusing more on the documentation.
 - Team agreed on being less perfectionist about the quality of the code. 
+
+## Meeting #5 
+Monday February 13th 2017  
+Time 13:00 PM to 14:00 PM (60 mins)  
+Participants: Philippe, Martin and Pablo    
+
+### Coding Help
+Small meeting to go over our assigned tasks and help each other out.  
+- Discussed the idea to write a short Front-end and Back-end tutorials on the gitHub wiki (here) to show other members how to get started with basic tasks.
+- Discussed about setting up backend tests with mocha and chai.
+- Discussed briefly the redux workflow.
+- Helped each other out and showed our progress on our current coding tasks.
