@@ -5,7 +5,7 @@ User side: Basic Login and account creation page
 Dev side: Set up domain, Continuous integration and Acceptance testing
 User side: Developed on Login and Creation page, Implemented a profile page.
 
-Burn Down
+## Burn Down
 ![](http://i.imgur.com/fAwx6jN.png)
 
 Velocity: 1.5 SP / Day
