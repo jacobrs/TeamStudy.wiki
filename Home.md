@@ -2,7 +2,8 @@
 
 Website Url: http://teamstudy.ca/
 
-
+###Agile Information
+[Agile Info](https://github.com/jacobrs/SOEN341/wiki/Agile-Information)
 
 ###Internal Meetings
 
