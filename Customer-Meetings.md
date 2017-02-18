@@ -59,3 +59,27 @@ Ta Mentioned that the GitHub needs to be more organized and follow conventions m
 Team asks how to properly assess the risk of a task/story 
 TA explains that it should be an estimation of how a task might affect others or the possibility of complications.
 It should be evaluated using: none, low, medium or high risk 
+
+
+# TA Meeting #4
+> **Date**: February 17th 2017
+
+**TA**:Checked:<br>
+* Registration Form<br>
+* Login Demonstration<br>
+* Demonstration of Travis - is working <br>
+* Sprint 3 issues<br>
+* Dashboard<br><br>
+Password validation did not work during login demonstration.<br>
+The last-minute changes to all user story descriptions had an impact on burndown chart.<br><br>
+
+**TA**:Comments:<br>
+* Good user stories/description<br>
+* Discussions on github are good<br>
+* For breakdown:<br>
+Need report infrastructure, to be able to test<br>
+Do stories, give story points, break down points, give hours per tasks, <u>use hours in burndown chart</u>.<br>
+* MeetUp.com for calendar feature<br><br>
+
+**Goals**: Increase velocity <br>
+**Main features of Sprint 3**: Study groups, Chat (replacing scratch pad and forum), Calendar (with booking TA meetings)
