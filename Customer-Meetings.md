@@ -83,3 +83,26 @@ Do stories, give story points, break down points, give hours per tasks, <u>use h
 
 **Goals**: Increase velocity <br>
 **Main features of Sprint 3**: Study groups, Chat (replacing scratch pad and forum), Calendar (with booking TA meetings)
+
+
+# TA Meeting #5
+> **Date**: March 3rd 2017
+
+**TA**:Checked:<br>
+* Cookies implemented<br>
+* Fixed login<br>
+* Sign-out button is functional<br>
+A lot of back-end was done so far for study groups and chat components.<br><br>
+
+**Goals**:<br>
+* Complete front-end portion for study group and chat features.<br><br>
+
+**Last Evaluation**:<br>
+* We lost point for commit messages; many didn't have reference. <br><br>
+
+**For Evaluation 3**:<br>
+* We need block diagram of architecture based on slides given in class. According to our system.<br>
+* Will also look at unit tests. Only a couple is fine. <br><br>
+
+**Comments**:<br>
+* Distribute issues; everyone should have an issue assigned, even if not everyone has commits.
