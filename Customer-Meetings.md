@@ -91,18 +91,18 @@ Do stories, give story points, break down points, give hours per tasks, <u>use h
 **TA**:Checked:<br>
 * Cookies implemented<br>
 * Fixed login<br>
-* Sign-out button is functional<br>
+* Sign-out button is functional<br><br>
 A lot of back-end was done so far for study groups and chat components.<br><br>
 
 **Goals**:<br>
-* Complete front-end portion for study group and chat features.<br><br>
+Complete front-end portion for study group and chat features.<br><br>
 
 **Last Evaluation**:<br>
-* We lost point for commit messages; many didn't have reference. <br><br>
+We lost point for commit messages; many didn't have reference. <br><br>
 
 **For Evaluation 3**:<br>
 * We need block diagram of architecture based on slides given in class. According to our system.<br>
 * Will also look at unit tests. Only a couple is fine. <br><br>
 
 **Comments**:<br>
-* Distribute issues; everyone should have an issue assigned, even if not everyone has commits.
+Distribute issues; everyone should have an issue assigned, even if not everyone has commits.
