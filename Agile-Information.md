@@ -17,3 +17,6 @@
 ### Burn Down
 ![](http://i.imgur.com/wFKmyH5.png)
 **Velocity**: 1.25 Hours / Day (Ratio of 1 SP =~ 1H)
+
+### Block Diagram of Architecture
+![](http://i.imgur.com/jguyyAJ.png)
