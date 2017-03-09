@@ -15,5 +15,5 @@
 **User side**: API for study groups, API for chat, Redisigned user Interface
 
 ### Burn Down
-![](http://imgur.com/6g3cR5h)
+![](http://i.imgur.com/6g3cR5h.png)
 **Velocity**: 1.5 SP / Day
