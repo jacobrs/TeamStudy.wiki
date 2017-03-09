@@ -9,3 +9,11 @@
 ![](http://i.imgur.com/fAwx6jN.png)
 
 **Velocity**: 1.5 SP / Day
+
+# Sprint 3
+**Dev side**: Full testing coverage    
+**User side**: API for study groups, API for chat, Redisigned user Interface
+
+### Burn Down
+![](http://imgur.com/6g3cR5h)
+**Velocity**: 1.5 SP / Day
