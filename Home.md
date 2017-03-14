@@ -1,11 +1,11 @@
-##TeamStudy
+## TeamStudy
 
 Website Url: http://teamstudy.ca/
 
-###Agile Information
+### Agile Information
 [Agile Info](https://github.com/jacobrs/SOEN341/wiki/Agile-Information)
 
-###Internal Meetings
+### Internal Meetings
 
 [Meeting 1](https://github.com/jacobrs/SOEN341/wiki/Internal-Meetings#meeting-1) (January 25th 2017)
 
@@ -17,7 +17,7 @@ Website Url: http://teamstudy.ca/
 
 [Meeting 5](https://github.com/jacobrs/SOEN341/wiki/Internal-Meetings#meeting-5) (February 13th 2017)
 
-###Customer Meetings
+### Customer Meetings
 
 [Meeting 1](https://github.com/jacobrs/SOEN341/wiki/Customer-Meetings#ta-meeting-1) (January 27th 2017)
 
