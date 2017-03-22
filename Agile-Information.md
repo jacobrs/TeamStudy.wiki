@@ -20,3 +20,11 @@
 
 ### Block Diagram of Architecture
 ![](http://i.imgur.com/jguyyAJ.png)
+
+
+# Sprint 4
+**Dev side**: Full acceptance testing   
+**User side**: Completed APIs and allowed user to edit his information
+### Burn Down
+![](http://i.imgur.com/8IY9PeY.png)
+**Velocity**: 1.25 Hours / Day (Ratio of 1 SP =~ 1H)
