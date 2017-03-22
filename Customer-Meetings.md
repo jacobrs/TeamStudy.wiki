@@ -106,3 +106,21 @@ We lost point for commit messages; many didn't have reference. <br><br>
 
 **Comments**:<br>
 Distribute issues; everyone should have an issue assigned, even if not everyone has commits.
+
+# TA Meeting #6
+> **Date**: March 18th 2017
+
+**TA**:Checked:<br>
+* Study group component<br>
+* Create study group form<br>
+Backend foor chat and study groups complete<br><br>
+
+**Goals**:<br>
+finishfront-end portion for study group and chat features.<br><br>
+
+**For Evaluation 4**:<br>
+* We need full manual acceptance tests for most important user stories<br>
+* We need to have the same code style and convention throughout the whole project <br><br>
+
+**Comments**:<br>
+If we can order features (epics) by priority in a separate milestone, it would be above and beyond requirements.
