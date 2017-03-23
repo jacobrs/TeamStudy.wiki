@@ -1,8 +1,8 @@
-### Table of Contents
-[User API](https://github.com/jacobrs/SOEN341/wiki/Backend-Documentation#user-api)   
-[StudyGroup API](https://github.com/jacobrs/SOEN341/wiki/Backend-Documentation#studygroup-api)  
-[Chat API](https://github.com/jacobrs/SOEN341/wiki/Backend-Documentation#chat-api)   
-[Database](https://github.com/jacobrs/SOEN341/wiki/Backend-Documentation#database)  
+## Table of Contents
+- [User API](https://github.com/jacobrs/SOEN341/wiki/Backend-Documentation#user-api)   
+- [StudyGroup API](https://github.com/jacobrs/SOEN341/wiki/Backend-Documentation#studygroup-api)  
+- [Chat API](https://github.com/jacobrs/SOEN341/wiki/Backend-Documentation#chat-api)   
+- [Database](https://github.com/jacobrs/SOEN341/wiki/Backend-Documentation#database)  
 
 ### User API
 
