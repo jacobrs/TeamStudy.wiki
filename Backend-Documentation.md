@@ -1,3 +1,8 @@
+### Table of Contents
+[User API](https://github.com/jacobrs/SOEN341/wiki/Backend-Documentation#user-api)   
+[StudyGroup API](https://github.com/jacobrs/SOEN341/wiki/Backend-Documentation#studygroup-api)   
+[Database](https://github.com/jacobrs/SOEN341/wiki/Backend-Documentation#database)  
+
 ### User API
 
 **/api/users**  
@@ -53,3 +58,5 @@ returns
 **/api/
 
 ### StudyGroup API
+
+### Database
