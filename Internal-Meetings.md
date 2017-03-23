@@ -103,3 +103,17 @@ Small meeting to go over our assigned tasks and help each other out.
 - Discussed about setting up backend tests with mocha and chai.
 - Discussed briefly the redux workflow.
 - Helped each other out and showed our progress on our current coding tasks.
+
+## Meeting #6 
+Monday March 22th 2017  
+Time 13:30 PM to 15:00 PM  
+Participants: Everyone
+
+### Discussion on priority of features
+- Concluded that we need to focus on functional implementation of the chat and study group system.
+- Discussed all the different technical features that need to be fixed and that are holding us back
+- Decided on our testing procedures and coverage levels
+
+### Bug fixing
+- A bug was introduced that caused the server to crash every time the profile was edited.
+- Working together we backtracked the origin of the bug and fixed it
