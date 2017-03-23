@@ -105,7 +105,7 @@ Small meeting to go over our assigned tasks and help each other out.
 - Helped each other out and showed our progress on our current coding tasks.
 
 ## Meeting #6 
-Monday March 22th 2017  
+Wednesday March 22th 2017  
 Time 13:30 PM to 15:00 PM  
 Participants: Everyone
 
