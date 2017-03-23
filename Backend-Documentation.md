@@ -52,3 +52,4 @@ returns
 
 **/api/
 
+### StudyGroup API
