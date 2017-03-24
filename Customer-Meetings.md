@@ -124,3 +124,37 @@ finishfront-end portion for study group and chat features.<br><br>
 
 **Comments**:<br>
 If we can order features (epics) by priority in a separate milestone, it would be above and beyond requirements.
+
+# TA Meeting #7
+> **Date**: March 24th 2017
+
+**TA**:Checked:<br>
+* Study group chat frontend<br>
+* Study group chat backend API<br>
+* Edit user infromation<br>
+* Manual tests<br>
+* Coding convention<br>
+* Coverage<br>
+* Tests<br>
+* Commit reference<br>
+* Meetings<br>
+* Burndown(look for commits for points)<br>
+<br><br>
+
+**Goals**:<br>
+*complete chat component, register users in study group<br>
+*debug study group<br>
+*Finish tasks for next sprint<br><br>
+
+**For Evaluation 5**:<br>
+* Manual<br>
+* Code structure<br>
+* Manual tests<br>
+* Quality tests<br>
+* Comments(depending on convention, easy to understand -> no comments)<br>
+* Do cleanup + new features(landing page?)<br>
+* Put online(slack) discussion for meetings(useful summary)<br><br>
+
+**Comments**:<br>
+* Not UserStory: backend, API(have parent UserStory and link issue to it)(Parent: chat, Children:Chat frontend, Chat backend<br>
+
