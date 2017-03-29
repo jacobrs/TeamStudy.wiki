@@ -125,14 +125,14 @@ Time 15:30 PM to 17:00 PM
 Participants: Dylan, Philippe, Olivier, Sam, Simon
 
 ### Discussion on tasks to finish for evaluation
--Group component
--Adding users by email to study group
--Chat component
--UserStory manual Testing
--Verify server side tests
+- Group component
+- Adding users by email to study group
+- Chat component
+- UserStory manual Testing
+- Verify server side tests
 
 ### General Discussion
--Priority of tasks
--Tentative schedule to complete the tasks
--Scheduling manual redaction
+- Priority of tasks
+- Tentative schedule to complete the tasks
+- Scheduling manual redaction
 
