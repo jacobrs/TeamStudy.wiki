@@ -117,3 +117,22 @@ Participants: Everyone
 ### Bug fixing
 - A bug was introduced that caused the server to crash every time the profile was edited.
 - Working together we backtracked the origin of the bug and fixed it
+
+# Sprint #5  
+## Meeting #7 
+Wednesday March 29th 2017  
+Time 15:30 PM to 17:00 PM  
+Participants: Dylan, Philippe, Olivier, Sam, Simon
+
+### Discussion on tasks to finish for evaluation
+-Group component
+-Adding users by email to study group
+-Chat component
+-UserStory manual Testing
+-Verify server side tests
+
+### General Discussion
+-Priority of tasks
+-Tentative schedule to complete the tasks
+-Scheduling manual redaction
+
