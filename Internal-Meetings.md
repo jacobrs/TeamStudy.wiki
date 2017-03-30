@@ -121,7 +121,7 @@ Participants: Everyone
 # Sprint #5  
 ## Meeting #7 
 Wednesday March 29th 2017  
-Time 15:30 PM to 17:00 PM  
+Time 15:30 PM to 17:30 PM  
 Participants: Dylan, Philippe, Olivier, Sam, Simon
 
 ### Discussion on tasks to finish for evaluation
