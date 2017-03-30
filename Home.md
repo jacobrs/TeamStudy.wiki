@@ -33,3 +33,5 @@ Website Url: http://teamstudy.ca/
 [Meeting 5](https://github.com/jacobrs/SOEN341/wiki/Customer-Meetings#ta-meeting-5) (March 3rd 2017)
 
 [Meeting 6](https://github.com/jacobrs/SOEN341/wiki/Customer-Meetings#ta-meeting-6) (March 18rd 2017)
+
+[Meeting 7](https://github.com/jacobrs/SOEN341/wiki/Internal-Meetings#meeting-7)(March 29th 2017)
