@@ -2,7 +2,8 @@
 - [User API](https://github.com/jacobrs/SOEN341/wiki/Backend-Documentation#user-api)   
 - [StudyGroup API](https://github.com/jacobrs/SOEN341/wiki/Backend-Documentation#studygroup-api)  
 - [Chat API](https://github.com/jacobrs/SOEN341/wiki/Backend-Documentation#chat-api)   
-- [Database](https://github.com/jacobrs/SOEN341/wiki/Backend-Documentation#database)  
+- [Database](https://github.com/jacobrs/SOEN341/wiki/Backend-Documentation#database) 
+- [Testing](https://github.com/jacobrs/SOEN341/wiki/Backend-Documentation#testing)   
 
 ### User API
 
@@ -63,3 +64,44 @@ returns
 ### Chat API
 
 ### Database
+
+_User Model_
+```
+const userSchema = new Schema({
+  cuid: { type: 'String', required: true },
+  firstName: { type: 'String', required: true },
+  lastName: { type: 'String', required: true },
+  studentId: { type: 'Number', required: true },
+  password: { type: 'String', required: true },
+  email: { type: 'String', required: true },
+  dateAdded: { type: 'Date', default: Date.now, required: true },
+  lastLogin: { type: 'Date', default: null, required: false },
+  studyGroups: ['studyGroup']
+});
+```
+
+_Study Group Model_
+```
+const studyGroupSchema = new Schema({
+  guid: { type: 'String', required: true },
+  groupName: { type: 'String', required: true },
+  course: { type: 'String', required: true },
+  teacher: { type: 'String', required: true },
+  description: { type: 'String', required: true },
+  dateAdded: { type: 'Date', default: Date.now, required: true },
+  chatMessages: ['message']
+});
+```
+
+_Message Model_
+```
+const messageSchema = new Schema({
+  cuid: { type: 'String', required: true },
+  dateSent: { type: 'Date', default: Date.now, required: true },
+  messageContent: { type: 'String', required: true },
+  author: { type: 'String', required: true },
+  studyGroup: { type: 'String', required: true },
+});
+```
+
+### Testing
