@@ -146,9 +146,33 @@ example:
 
 ### StudyGroup API
 
+**/api/studyGroups/**   
+(GET) get all study groups  
+
+**/api/studyGroups/**  
+(POST) create a study group  
+
+**/api/studyGroups/:guid/add/:cuid**  
+(GET) add specific user (cuid) to specific study group (guid) 
+
+**/api/studyGroups/:guid**   
+(GET) get specific study group (guid)  
+
+**/api/studyGroups/:guid/messages**  
+(GET) get specific study group messages    
+
+**/api/studyGroups/:guid/addMessage**  
+(PUT) add a message to a study group  
+
+
+**/api/studyGroups/:guid/deleteMessages**  
+(DELETE) delete messages from a study group
+
 ### Chat API
 
 ### Database
+
+The application uses MongoDB to store the data. MongoDB is a document-oriented database that uses JSON-like documents with schemas. It also makes use of Mongoose library that provides a straight-forward, schema-based solution to model the application data. The models are defined as follows
 
 _User Model_
 ```
