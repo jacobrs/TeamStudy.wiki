@@ -213,4 +213,7 @@ const messageSchema = new Schema({
 });
 ```
 
-### Testing
+### Testing  
+The backend api endpoints were tested using 2 different methods; 
+- using the POSTMAN application 
+- using AVAjs assertion library
