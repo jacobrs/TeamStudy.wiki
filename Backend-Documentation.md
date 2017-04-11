@@ -8,34 +8,61 @@
 ### User API
 
 **/api/users**  
-(GET) returns all users
+(GET) returns all users  
+example:  
+`/api/users` returns  
+```
+{
+  "users": [
+    {
+      "_id": "58ec1ad5fd4e9b1103836d19",
+      "cuid": "cj1crwsf00000czgaezowh3b7",
+      "firstName": "Harry",
+      "lastName": "Potter",
+      "email": "harry@gmail.com",
+      "password": "9171ad1004e86fbda3975a14ad827231f869c3588c30e681adeedc9e406fb7e94459806814866737f1ac6ca8cf07e0f3fdd4f8618f577231fb37b71472731fd4",
+      "studentId": 15675334,
+      "__v": 0,
+      "studyGroups": [],
+      "lastLogin": null,
+      "dateAdded": "2017-04-10T23:52:53.688Z"
+    },
+   ...// more users
+  ]
+}
+``` 
+
+**/api/users/me**  
+(GET) refresh user session  
+ 
+**/api/users/logout**  
+(GET) logout current user  
 
 **/api/users/:cuid**  
 (GET) returns a specific user  
 example: 
-`/api/users/cj0efky0x00008hgaz5sqw82p` returns  
+`/api/users/cj1crwsf00000czgaezowh3b7` returns  
 ```
 {
   "user": {
-    "_id": "58cc6b477889846b81af73d0",
-    "cuid": "cj0efky0x00008hgaz5sqw82p",
-    "firstName": "abe",
-    "lastName": "aa",
-    "studentId": 12345678,
-    "email": "abe@abe.abe",
-    "__v": 1,
-    "studyGroups": [
-      "cj0fb797c0000t4gamzrfc77k"
-    ],
+    "_id": "58ec1ad5fd4e9b1103836d19",
+    "cuid": "cj1crwsf00000czgaezowh3b7",
+    "firstName": "Harry",
+    "lastName": "Potter",
+    "email": "harry@gmail.com",
+    "studentId": 15675334,
+    "__v": 0,
+    "studyGroups": [],
     "lastLogin": null,
-    "dateAdded": "2017-03-17T23:03:35.728Z"
+    "dateAdded": "2017-04-10T23:52:53.688Z"
   }
 }
 ```
 
-**/api/users**   
+**/api/users/:cuid**   
 (POST) create an user   
 example: 
+`/api/users/cj1crwsf00000czgaezowh3b7`  
 submitting  
 `{ "user" : {"firstName":"Harry", "lastName":"Potter","email":"harry@gmail.com", "password":"hermayoni", "studentId":"15675334"}}`  
 returns
@@ -43,21 +70,79 @@ returns
 {
   "user": {
     "__v": 0,
-    "cuid": "cj0fddc1u00002agawx5yvm2w",
+    "cuid": "cj1crwsf00000czgaezowh3b7",
     "firstName": "Harry",
     "lastName": "Potter",
     "email": "harry@gmail.com",
-    "password": "9171ad1004e86fbda3975a14ad827231f869c3588c30e681adeedc7b71472731fd4",
+    "password": "9171ad1004e86fbda3975a14ad827231f869c3588c30e681adeedc9e406fb7e94459806814866737f1ac6ca8cf07e0f3fdd4f8618f577231fb37b71472731fd4",
     "studentId": 15675334,
-    "_id": "58cd48f785bf9b19a286fd04",
+    "_id": "58ec1ad5fd4e9b1103836d19",
     "studyGroups": [],
     "lastLogin": null,
-    "dateAdded": "2017-03-18T14:49:27.607Z"
+    "dateAdded": "2017-04-10T23:52:53.688Z"
+  }
+}
+```  
+**/api/users/:cuid**   
+(PUT) update an user   
+example:  
+`/api/users/cj1crwsf00000czgaezowh3b7`  
+submitting  
+`{ "user" : {"firstName":"Ron", "lastName":"Potter","email":"harry@gmail.com", "password":"hermayoni", "studentId":"15675334"}}`  
+returns
+```
+{
+  "user": {
+    "__v": 0,
+    "cuid": "cj1crwsf00000czgaezowh3b7",
+    "firstName": "Ron",
+    "lastName": "Potter",
+    "email": "harry@gmail.com",
+    "password": "9171ad1004e86fbda3975a14ad827231f869c3588c30e681adeedc9e406fb7e94459806814866737f1ac6ca8cf07e0f3fdd4f8618f577231fb37b71472731fd4",
+    "studentId": 15675334,
+    "_id": "58ec1ad5fd4e9b1103836d19",
+    "studyGroups": [],
+    "lastLogin": null,
+    "dateAdded": "2017-04-10T23:52:53.688Z"
   }
 }
 ```  
 
-**/api/
+**/api/users/:cuid**   
+(DELETE) deletes an user 
+example:  
+`/api/users/cj1crwsf00000czgaezowh3b7`  
+deletes user and sends no response. 
+
+**/api/users/login**  
+(POST) login an existing user
+example: 
+submitting  
+`{"email":"Harry", "password":"leviozza"}`  
+returns
+```
+{
+  "user": {
+    "_id": "58ec1ad5fd4e9b1103836d19",
+    "cuid": "cj1crwsf00000czgaezowh3b7",
+    "firstName": "Harry",
+    "lastName": "Potter",
+    "email": "harry@gmail.com",
+    "studentId": 15675334,
+    "__v": 0,
+    "studyGroups": [],
+    "lastLogin": null,
+    "dateAdded": "2017-04-10T23:52:53.688Z"
+  },
+  "statusCode": 200
+}
+```  
+
+**/api/users/:cuid/studyGroups**  
+(GET) returns user's studygroups   
+example:  
+`/api/users/cj1crwsf00000czgaezowh3b7/studyGroups`  
+
 
 ### StudyGroup API
 
