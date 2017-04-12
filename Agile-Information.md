@@ -28,3 +28,10 @@
 ### Burn Down
 ![](http://i.imgur.com/8IY9PeY.png)
 **Velocity**: 1.25 Hours / Day (Ratio of 1 SP =~ 1H)
+
+# Sprint 5
+**Dev side**: Api for chat and study groups  
+**User side**: Realease ready version, fully functional chat and study groups, redesigned UI
+### Burn Down
+![](http://i.imgur.com/inIyuex.png)
+**Velocity**: 1.9 Hours / Day (Ratio of 1 SP =~ 1H)
