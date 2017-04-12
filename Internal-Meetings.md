@@ -136,7 +136,6 @@ Participants: Dylan, Philippe, Olivier, Sam, Simon
 - Tentative schedule to complete the tasks
 - Scheduling manual redaction
 
-# Sprint #5  
 ## Meeting #8 
 Wednesday April 12th 2017  
 Time 10:00 AM to 1:00 PM  
